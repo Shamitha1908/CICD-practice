@@ -1,0 +1,570 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - link "app-store" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img "app-store" [ref=e9] [cursor=pointer]
+      - button "Chennai" [ref=e11] [cursor=pointer]:
+        - generic [ref=e12] [cursor=pointer]:
+          - img [ref=e14] [cursor=pointer]
+          - generic [ref=e17] [cursor=pointer]:
+            - generic [ref=e18] [cursor=pointer]: Chennai
+            - generic [ref=e19] [cursor=pointer]: Tamil Nadu
+    - generic [ref=e20]:
+      - generic [ref=e22]:
+        - link "For you" [ref=e23] [cursor=pointer]:
+          - /url: /
+        - link "Dining" [ref=e24] [cursor=pointer]:
+          - /url: /dining/
+        - link "Events" [ref=e25] [cursor=pointer]:
+          - /url: /events/
+        - link "Movies" [ref=e26] [cursor=pointer]:
+          - /url: /movies/
+        - link "Activities" [ref=e27] [cursor=pointer]:
+          - /url: /activities/
+      - generic [ref=e28]:
+        - link "Search for events, movies and restaurants" [ref=e30] [cursor=pointer]:
+          - /url: /search
+          - generic [ref=e31] [cursor=pointer]:
+            - img [ref=e33] [cursor=pointer]
+            - generic [ref=e35] [cursor=pointer]: Search for events, movies and restaurants
+        - button "User Avatar" [ref=e36] [cursor=pointer]:
+          - img [ref=e38] [cursor=pointer]
+  - generic [ref=e40]:
+    - generic [ref=e41]:
+      - generic [ref=e42]:
+        - navigation "breadcrumb":
+          - list:
+            - listitem:
+              - link "Chennai":
+                - /url: ""
+              - generic: /
+            - listitem:
+              - generic: GUNTUR GONGURA
+      - generic [ref=e43]:
+        - img "Image" [ref=e47] [cursor=pointer]
+        - img "Image" [ref=e52] [cursor=pointer]
+        - img "Image" [ref=e57] [cursor=pointer]
+        - img "Image" [ref=e62] [cursor=pointer]
+        - generic [ref=e64]:
+          - img "Image" [ref=e67] [cursor=pointer]
+          - button "Show all photos" [ref=e70] [cursor=pointer]:
+            - img [ref=e71] [cursor=pointer]
+            - generic [ref=e73] [cursor=pointer]: Show all photos
+      - generic [ref=e74]:
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - heading "GUNTUR GONGURA" [level=1] [ref=e77]
+            - generic [ref=e78]:
+              - generic [ref=e79]:
+                - 'img "Rating: 4.2 stars" [ref=e80]':
+                  - generic [ref=e81]:
+                    - generic [ref=e82]: "4.2"
+                    - img [ref=e83]
+                - generic [ref=e85]: "|"
+              - generic [ref=e86]:
+                - generic [ref=e87]: ₹1000 for two
+                - generic [ref=e88]: "|"
+              - generic [ref=e91] [cursor=pointer]:
+                - generic [ref=e92] [cursor=pointer]: Open •
+                - time [ref=e93] [cursor=pointer]: 11:00 AM to 3:45 PM
+                - img [ref=e94] [cursor=pointer]
+            - generic [ref=e96]:
+              - img [ref=e98]
+              - generic [ref=e100]: Old 34, New 12, Ground Floor, Rajiv Gandhi Salai, Egatoor, Chennai
+            - generic [ref=e102]:
+              - button "Directions" [ref=e103] [cursor=pointer]:
+                - img [ref=e104] [cursor=pointer]
+                - text: Directions
+              - button "Share" [ref=e106] [cursor=pointer]:
+                - img [ref=e107] [cursor=pointer]
+                - text: Share
+              - button "Call" [ref=e109] [cursor=pointer]:
+                - img [ref=e110] [cursor=pointer]
+                - text: Call
+          - generic [ref=e112]:
+            - heading "Offers" [level=2] [ref=e114]
+            - generic [ref=e115]:
+              - generic [ref=e118]:
+                - article "Prebook Carnival Offer Card" [ref=e119]:
+                  - region "Offer Highlights" [ref=e120]:
+                    - heading "FLAT 15% OFF" [level=2] [ref=e123]
+                    - img [ref=e127]
+                  - region "Offer Details" [ref=e129]:
+                    - generic [ref=e130]:
+                      - paragraph [ref=e131]: From 3:00 PM, today
+                      - paragraph [ref=e132]: 71 slots left
+                - article "Prebook Carnival Offer Card" [ref=e133]:
+                  - region "Offer Highlights" [ref=e134]:
+                    - heading "FLAT 10% OFF" [level=2] [ref=e137]
+                    - img [ref=e141]
+                  - region "Offer Details" [ref=e143]:
+                    - generic [ref=e144]:
+                      - paragraph [ref=e145]: No booking required
+                      - paragraph [ref=e146]: Valid all day
+              - generic [ref=e147]:
+                - group "Additional offers" [ref=e148]:
+                  - generic [ref=e149]:
+                    - img [ref=e150]
+                    - heading "Additional offers" [level=2] [ref=e154]
+                - generic [ref=e155]:
+                  - button [ref=e157] [cursor=pointer]:
+                    - img [ref=e158] [cursor=pointer]
+                  - generic [ref=e161]:
+                    - article [ref=e162] [cursor=pointer]:
+                      - img "Bank logo" [ref=e165] [cursor=pointer]
+                      - generic [ref=e167] [cursor=pointer]:
+                        - heading "Flat 10% OFF up to ₹150" [level=2] [ref=e168] [cursor=pointer]
+                        - paragraph [ref=e169] [cursor=pointer]: Exclusive offer
+                    - article [ref=e170] [cursor=pointer]:
+                      - img "Bank logo" [ref=e173] [cursor=pointer]
+                      - generic [ref=e175] [cursor=pointer]:
+                        - heading "10% OFF up to ₹200 on TIDE Cards" [level=2] [ref=e176] [cursor=pointer]
+                        - paragraph [ref=e177] [cursor=pointer]: Bank offer
+                    - article [ref=e178] [cursor=pointer]:
+                      - img "Bank logo" [ref=e181] [cursor=pointer]
+                      - generic [ref=e183] [cursor=pointer]:
+                        - heading "Flat ₹350 OFF on Credit Cards" [level=2] [ref=e184] [cursor=pointer]
+                        - paragraph [ref=e185] [cursor=pointer]: Bank offer
+                    - article [ref=e186] [cursor=pointer]:
+                      - img "Bank logo" [ref=e189] [cursor=pointer]
+                      - generic [ref=e191] [cursor=pointer]:
+                        - heading "Flat ₹1000 OFF on AU Infinite Visa Credit Card" [level=2] [ref=e192] [cursor=pointer]
+                        - paragraph [ref=e193] [cursor=pointer]: Bank offer
+                    - article [ref=e194] [cursor=pointer]:
+                      - img "Bank logo" [ref=e197] [cursor=pointer]
+                      - generic [ref=e199] [cursor=pointer]:
+                        - heading "20% OFF up to ₹1200 on Credit Cards" [level=2] [ref=e200] [cursor=pointer]
+                        - paragraph [ref=e201] [cursor=pointer]: Bank offer
+                    - article [ref=e202] [cursor=pointer]:
+                      - img "Bank logo" [ref=e205] [cursor=pointer]
+                      - generic [ref=e207] [cursor=pointer]:
+                        - heading "Flat ₹300 OFF on IndusInd Bank Debit Cards" [level=2] [ref=e208] [cursor=pointer]
+                        - paragraph [ref=e209] [cursor=pointer]: Bank offer
+                    - article [ref=e210] [cursor=pointer]:
+                      - img "Bank logo" [ref=e213] [cursor=pointer]
+                      - generic [ref=e215] [cursor=pointer]:
+                        - heading "15% OFF up to ₹2000 on Amex Corporate Credit Cards" [level=2] [ref=e216] [cursor=pointer]
+                        - paragraph [ref=e217] [cursor=pointer]: Bank offer
+                    - article [ref=e218] [cursor=pointer]:
+                      - img "Bank logo" [ref=e221] [cursor=pointer]
+                      - generic [ref=e223] [cursor=pointer]:
+                        - heading "10% OFF for up to ₹1000 on Premier Credit Cards" [level=2] [ref=e224] [cursor=pointer]
+                        - paragraph [ref=e225] [cursor=pointer]: Bank offer
+                    - article [ref=e226] [cursor=pointer]:
+                      - img "Bank logo" [ref=e229] [cursor=pointer]
+                      - generic [ref=e231] [cursor=pointer]:
+                        - heading "10% OFF up to ₹350 on Debit Cards" [level=2] [ref=e232] [cursor=pointer]
+                        - paragraph [ref=e233] [cursor=pointer]: Bank offer
+                    - article [ref=e234] [cursor=pointer]:
+                      - img "Bank logo" [ref=e237] [cursor=pointer]
+                      - generic [ref=e239] [cursor=pointer]:
+                        - heading "15% OFF up to ₹500 on Credit Cards" [level=2] [ref=e240] [cursor=pointer]
+                        - paragraph [ref=e241] [cursor=pointer]: Bank offer
+                    - article [ref=e242] [cursor=pointer]:
+                      - img "Bank logo" [ref=e245] [cursor=pointer]
+                      - generic [ref=e247] [cursor=pointer]:
+                        - heading "10% OFF for up to ₹200 on Platinum Credit Cards" [level=2] [ref=e248] [cursor=pointer]
+                        - paragraph [ref=e249] [cursor=pointer]: Bank offer
+                    - article [ref=e250] [cursor=pointer]:
+                      - img "Bank logo" [ref=e253] [cursor=pointer]
+                      - generic [ref=e255] [cursor=pointer]:
+                        - heading "Flat ₹150 OFF and ₹50 CRED cashback using CRED UPI" [level=2] [ref=e256] [cursor=pointer]
+                        - paragraph [ref=e257] [cursor=pointer]: Bank offer
+                    - article [ref=e258] [cursor=pointer]:
+                      - img "Bank logo" [ref=e261] [cursor=pointer]
+                      - generic [ref=e263] [cursor=pointer]:
+                        - heading "15% OFF up to ₹500 on Credit Cards" [level=2] [ref=e264] [cursor=pointer]
+                        - paragraph [ref=e265] [cursor=pointer]: Bank offer
+                    - article [ref=e266] [cursor=pointer]:
+                      - img "Bank logo" [ref=e269] [cursor=pointer]
+                      - generic [ref=e271] [cursor=pointer]:
+                        - heading "Get 15% OFF up to ₹750" [level=2] [ref=e272] [cursor=pointer]
+                        - paragraph [ref=e273] [cursor=pointer]: Bank offer
+                    - article [ref=e274] [cursor=pointer]:
+                      - img "Bank logo" [ref=e277] [cursor=pointer]
+                      - generic [ref=e279] [cursor=pointer]:
+                        - heading "20% OFF up to ₹5000 on Solitaire Credit Cards" [level=2] [ref=e280] [cursor=pointer]
+                        - paragraph [ref=e281] [cursor=pointer]: Bank offer
+                    - article [ref=e282] [cursor=pointer]:
+                      - img "Bank logo" [ref=e285] [cursor=pointer]
+                      - generic [ref=e287] [cursor=pointer]:
+                        - heading "20% OFF up to ₹750 on Kotak 811 Infinity Metal Debit Card" [level=2] [ref=e288] [cursor=pointer]
+                        - paragraph [ref=e289] [cursor=pointer]: Bank offer
+                    - article [ref=e290] [cursor=pointer]:
+                      - img "Bank logo" [ref=e293] [cursor=pointer]
+                      - generic [ref=e295] [cursor=pointer]:
+                        - heading "Extra Flat Rs 300 off with ICICI Bank Culinary Treats" [level=2] [ref=e296] [cursor=pointer]
+                        - paragraph [ref=e297] [cursor=pointer]: Bank offer
+                    - article [ref=e298] [cursor=pointer]:
+                      - img "Bank logo" [ref=e301] [cursor=pointer]
+                      - generic [ref=e303] [cursor=pointer]:
+                        - heading "Get 15% upto ₹1200 on RuPay CC UPI" [level=2] [ref=e304] [cursor=pointer]
+                        - paragraph [ref=e305] [cursor=pointer]: Bank offer
+                    - article [ref=e306] [cursor=pointer]:
+                      - img "Bank logo" [ref=e309] [cursor=pointer]
+                      - generic [ref=e311] [cursor=pointer]:
+                        - heading "10% OFF for up to ₹1000 on HSBC TravelOne Credit Card" [level=2] [ref=e312] [cursor=pointer]
+                        - paragraph [ref=e313] [cursor=pointer]: Bank offer
+                    - article [ref=e314] [cursor=pointer]:
+                      - img "Bank logo" [ref=e317] [cursor=pointer]
+                      - generic [ref=e319] [cursor=pointer]:
+                        - heading "10% OFF for up to ₹400 on Platinum Credit Cards" [level=2] [ref=e320] [cursor=pointer]
+                        - paragraph [ref=e321] [cursor=pointer]: Bank offer
+                    - article [ref=e322] [cursor=pointer]:
+                      - img "Bank logo" [ref=e325] [cursor=pointer]
+                      - generic [ref=e327] [cursor=pointer]:
+                        - heading "10% OFF up to ₹500 on Debit Cards" [level=2] [ref=e328] [cursor=pointer]
+                        - paragraph [ref=e329] [cursor=pointer]: Bank offer
+                    - article [ref=e330] [cursor=pointer]:
+                      - img "Bank logo" [ref=e333] [cursor=pointer]
+                      - generic [ref=e335] [cursor=pointer]:
+                        - heading "12% OFF for up to ₹1000 on HSBC Prive Credit Cards" [level=2] [ref=e336] [cursor=pointer]
+                        - paragraph [ref=e337] [cursor=pointer]: Bank offer
+                    - article [ref=e338] [cursor=pointer]:
+                      - img "Bank logo" [ref=e341] [cursor=pointer]
+                      - generic [ref=e343] [cursor=pointer]:
+                        - heading "10% OFF up to ₹500 on First Power Women Platinum & Signature Debit Cards" [level=2] [ref=e344] [cursor=pointer]
+                        - paragraph [ref=e345] [cursor=pointer]: Bank offer
+                    - article [ref=e346] [cursor=pointer]:
+                      - img "Bank logo" [ref=e349] [cursor=pointer]
+                      - generic [ref=e351] [cursor=pointer]:
+                        - heading "12% OFF for up to ₹1000 on Taj Credit Card" [level=2] [ref=e352] [cursor=pointer]
+                        - paragraph [ref=e353] [cursor=pointer]: Bank offer
+                    - article [ref=e354] [cursor=pointer]:
+                      - img "Bank logo" [ref=e357] [cursor=pointer]
+                      - generic [ref=e359] [cursor=pointer]:
+                        - heading "10% OFF up to ₹500 on Credit Cards" [level=2] [ref=e360] [cursor=pointer]
+                        - paragraph [ref=e361] [cursor=pointer]: Bank offer
+                    - article [ref=e362] [cursor=pointer]:
+                      - img "Bank logo" [ref=e365] [cursor=pointer]
+                      - generic [ref=e367] [cursor=pointer]:
+                        - heading "10% OFF up to ₹750 on IVY Debit Cards" [level=2] [ref=e368] [cursor=pointer]
+                        - paragraph [ref=e369] [cursor=pointer]: Bank offer
+                    - article [ref=e370] [cursor=pointer]:
+                      - img "Bank logo" [ref=e373] [cursor=pointer]
+                      - generic [ref=e375] [cursor=pointer]:
+                        - heading "Extra Flat ₹300 OFF on Amazon Pay Credit Card" [level=2] [ref=e376] [cursor=pointer]
+                        - paragraph [ref=e377] [cursor=pointer]: Bank offer
+                    - article [ref=e378] [cursor=pointer]:
+                      - img "Bank logo" [ref=e381] [cursor=pointer]
+                      - generic [ref=e383] [cursor=pointer]:
+                        - heading "Flat ₹400 OFF on Credit Cards" [level=2] [ref=e384] [cursor=pointer]
+                        - paragraph [ref=e385] [cursor=pointer]: Bank offer
+                    - article [ref=e386] [cursor=pointer]:
+                      - img "Bank logo" [ref=e389] [cursor=pointer]
+                      - generic [ref=e391] [cursor=pointer]:
+                        - heading "Flat ₹500 OFF on Credit Cards" [level=2] [ref=e392] [cursor=pointer]
+                        - paragraph [ref=e393] [cursor=pointer]: Bank offer
+          - generic [ref=e394]:
+            - generic [ref=e395]:
+              - heading "Menu" [level=2] [ref=e396]
+              - paragraph [ref=e398]: Updated 9 days ago
+            - generic [ref=e401]:
+              - region "Restaurant Menu" [ref=e402]:
+                - article [ref=e406]:
+                  - figure "Food 11 pages" [ref=e407]:
+                    - img "Menu" [ref=e410] [cursor=pointer]
+                    - generic [ref=e412]:
+                      - heading "Food" [level=3] [ref=e413]
+                      - paragraph [ref=e414]: 11 pages
+              - region "Restaurant Menu" [ref=e415]:
+                - article [ref=e419]:
+                  - figure "Beverages 1 pages" [ref=e420]:
+                    - img "Menu" [ref=e423] [cursor=pointer]
+                    - generic [ref=e425]:
+                      - heading "Beverages" [level=3] [ref=e426]
+                      - paragraph [ref=e427]: 1 pages
+          - generic [ref=e428]:
+            - heading "Ratings & reviews" [level=2] [ref=e430]
+            - generic [ref=e431]:
+              - region "Overall Rating Summary" [ref=e432]:
+                - article [ref=e433]:
+                  - 'img "Rating: 4.2 stars" [ref=e434]':
+                    - generic [ref=e435]:
+                      - generic [ref=e436]: "4.2"
+                      - img [ref=e437]
+                  - generic [ref=e439]: Based on 591 ratings
+                  - generic [ref=e440]:
+                    - generic [ref=e441]: how are ratings calculated?
+                    - img [ref=e443]
+                - article [ref=e448]:
+                  - generic [ref=e449]:
+                    - generic [ref=e450]: "4.1"
+                    - generic [ref=e451]: Ambience
+                  - generic [ref=e452]:
+                    - generic [ref=e453]: "4.2"
+                    - generic [ref=e454]: Food
+                  - generic [ref=e455]:
+                    - generic [ref=e456]: "4.2"
+                    - generic [ref=e457]: Service
+              - generic [ref=e458]:
+                - heading "14 reviews" [level=2] [ref=e461]
+                - generic [ref=e463]:
+                  - button [ref=e465] [cursor=pointer]:
+                    - img [ref=e466] [cursor=pointer]
+                  - generic [ref=e469]:
+                    - group "User review" [ref=e471] [cursor=pointer]:
+                      - generic "Reviewer info" [ref=e472] [cursor=pointer]:
+                        - img [ref=e475] [cursor=pointer]
+                        - generic [ref=e477] [cursor=pointer]:
+                          - paragraph [ref=e478] [cursor=pointer]: Surendra
+                          - paragraph [ref=e479] [cursor=pointer]: 2 weeks ago
+                        - 'img "Rating: 4 stars" [ref=e481] [cursor=pointer]':
+                          - generic [ref=e482] [cursor=pointer]:
+                            - generic [ref=e483] [cursor=pointer]: "4.0"
+                            - img [ref=e484] [cursor=pointer]
+                      - paragraph [ref=e486] [cursor=pointer]: when u r making other people sit in the same table atleast ask the persons who are already eating in that place
+                    - group "User review" [ref=e488] [cursor=pointer]:
+                      - generic "Reviewer info" [ref=e489] [cursor=pointer]:
+                        - img [ref=e492] [cursor=pointer]
+                        - generic [ref=e494] [cursor=pointer]:
+                          - paragraph [ref=e495] [cursor=pointer]: Aritra Ganai
+                          - paragraph [ref=e496] [cursor=pointer]: 2 weeks ago
+                        - 'img "Rating: 3 stars" [ref=e498] [cursor=pointer]':
+                          - generic [ref=e499] [cursor=pointer]:
+                            - generic [ref=e500] [cursor=pointer]: "3.0"
+                            - img [ref=e501] [cursor=pointer]
+                      - paragraph [ref=e503] [cursor=pointer]: Had to wait in queue in after booking slots in advance, nk priority given to customers even if you book from earlier
+                    - group "User review" [ref=e505] [cursor=pointer]:
+                      - generic "Reviewer info" [ref=e506] [cursor=pointer]:
+                        - img [ref=e509] [cursor=pointer]
+                        - generic [ref=e511] [cursor=pointer]:
+                          - paragraph [ref=e512] [cursor=pointer]: Meghana Pullagura
+                          - paragraph [ref=e513] [cursor=pointer]: 1 month ago
+                        - 'img "Rating: 4 stars" [ref=e515] [cursor=pointer]':
+                          - generic [ref=e516] [cursor=pointer]:
+                            - generic [ref=e517] [cursor=pointer]: "4.0"
+                            - img [ref=e518] [cursor=pointer]
+                      - paragraph [ref=e520] [cursor=pointer]: Good ambience Food tastes good, except it takes more time for preparations.
+                    - group "User review" [ref=e522] [cursor=pointer]:
+                      - generic "Reviewer info" [ref=e523] [cursor=pointer]:
+                        - img [ref=e526] [cursor=pointer]
+                        - generic [ref=e528] [cursor=pointer]:
+                          - paragraph [ref=e529] [cursor=pointer]: Kushal Varma
+                          - paragraph [ref=e530] [cursor=pointer]: 1 month ago
+                        - 'img "Rating: 3 stars" [ref=e532] [cursor=pointer]':
+                          - generic [ref=e533] [cursor=pointer]:
+                            - generic [ref=e534] [cursor=pointer]: "3.0"
+                            - img [ref=e535] [cursor=pointer]
+                      - paragraph [ref=e537] [cursor=pointer]: There was chicken in a paneer biryani. The food was good but such mistakes are unacceptable.
+                    - group "User review" [ref=e539] [cursor=pointer]:
+                      - generic "Reviewer info" [ref=e540] [cursor=pointer]:
+                        - img [ref=e543] [cursor=pointer]
+                        - generic [ref=e545] [cursor=pointer]:
+                          - paragraph [ref=e546] [cursor=pointer]: Jami Sarikha
+                          - paragraph [ref=e547] [cursor=pointer]: 1 month ago
+                        - 'img "Rating: 5 stars" [ref=e549] [cursor=pointer]':
+                          - generic [ref=e550] [cursor=pointer]:
+                            - generic [ref=e551] [cursor=pointer]: "5.0"
+                            - img [ref=e552] [cursor=pointer]
+                      - paragraph [ref=e554] [cursor=pointer]: Food tastes good. perfect in spicy . Good and friendly service .Very responsive .Prices are also reasonable. Must try one .
+                      - generic [ref=e555] [cursor=pointer]:
+                        - img "Review Image" [ref=e556] [cursor=pointer]:
+                          - img "Review Image" [ref=e559] [cursor=pointer]
+                        - img "Review Image" [ref=e561] [cursor=pointer]:
+                          - img "Review Image" [ref=e564] [cursor=pointer]
+                    - group "User review" [ref=e567] [cursor=pointer]:
+                      - generic "Reviewer info" [ref=e568] [cursor=pointer]:
+                        - img [ref=e571] [cursor=pointer]
+                        - generic [ref=e573] [cursor=pointer]:
+                          - paragraph [ref=e574] [cursor=pointer]: Kundan Arun Kumar
+                          - paragraph [ref=e575] [cursor=pointer]: 2 months ago
+                        - 'img "Rating: 5 stars" [ref=e577] [cursor=pointer]':
+                          - generic [ref=e578] [cursor=pointer]:
+                            - generic [ref=e579] [cursor=pointer]: "5.0"
+                            - img [ref=e580] [cursor=pointer]
+                      - paragraph [ref=e582] [cursor=pointer]: second time in a month, this is getting added to one of my favorite restaurants.
+                      - generic [ref=e583] [cursor=pointer]:
+                        - img "Review Image" [ref=e584] [cursor=pointer]:
+                          - img "Review Image" [ref=e587] [cursor=pointer]
+                        - img "Review Image" [ref=e589] [cursor=pointer]:
+                          - img "Review Image" [ref=e592] [cursor=pointer]
+                    - group "User review" [ref=e595] [cursor=pointer]:
+                      - generic "Reviewer info" [ref=e596] [cursor=pointer]:
+                        - img [ref=e599] [cursor=pointer]
+                        - generic [ref=e601] [cursor=pointer]:
+                          - paragraph [ref=e602] [cursor=pointer]: RAMANAN
+                          - paragraph [ref=e603] [cursor=pointer]: 2 months ago
+                        - 'img "Rating: 5 stars" [ref=e605] [cursor=pointer]':
+                          - generic [ref=e606] [cursor=pointer]:
+                            - generic [ref=e607] [cursor=pointer]: "5.0"
+                            - img [ref=e608] [cursor=pointer]
+                      - paragraph [ref=e610] [cursor=pointer]: The restaurant provided a truly delightful dining experience overall. The servers were incredibly attentive and provided excellent service throughout the meal. The ambiance was warm and inviting, creating a pleasant atmosphere for everyone. The combination of great service and a nice atmosphere made the experience very enjoyable. I would recommend it to anyone seeking a positive dining experience.
+                    - group "User review" [ref=e612] [cursor=pointer]:
+                      - generic "Reviewer info" [ref=e613] [cursor=pointer]:
+                        - img [ref=e616] [cursor=pointer]
+                        - generic [ref=e618] [cursor=pointer]:
+                          - paragraph [ref=e619] [cursor=pointer]: Sree S
+                          - paragraph [ref=e620] [cursor=pointer]: 3 months ago
+                        - 'img "Rating: 3 stars" [ref=e622] [cursor=pointer]':
+                          - generic [ref=e623] [cursor=pointer]:
+                            - generic [ref=e624] [cursor=pointer]: "3.0"
+                            - img [ref=e625] [cursor=pointer]
+                      - paragraph [ref=e627] [cursor=pointer]: Service was too damn slow. Packing charges were added individually for the pending items which we packed. Taste wise, it was good. No Complaints.
+                    - group "User review" [ref=e629] [cursor=pointer]:
+                      - generic "Reviewer info" [ref=e630] [cursor=pointer]:
+                        - img [ref=e633] [cursor=pointer]
+                        - generic [ref=e635] [cursor=pointer]:
+                          - paragraph [ref=e636] [cursor=pointer]: Kundan Arun Kumar
+                          - paragraph [ref=e637] [cursor=pointer]: 3 months ago
+                        - 'img "Rating: 5 stars" [ref=e639] [cursor=pointer]':
+                          - generic [ref=e640] [cursor=pointer]:
+                            - generic [ref=e641] [cursor=pointer]: "5.0"
+                            - img [ref=e642] [cursor=pointer]
+                      - paragraph [ref=e644] [cursor=pointer]: Food is very yummy, soup, starters, Potlam biryani and the most special Apricot delight loved it
+                      - generic [ref=e645] [cursor=pointer]:
+                        - img "Review Image" [ref=e646] [cursor=pointer]:
+                          - img "Review Image" [ref=e649] [cursor=pointer]
+                        - img "Review Image" [ref=e651] [cursor=pointer]:
+                          - img "Review Image" [ref=e654] [cursor=pointer]
+                        - img "Review Image" [ref=e656] [cursor=pointer]:
+                          - img "Review Image" [ref=e659] [cursor=pointer]
+                        - img "Review Image" [ref=e661] [cursor=pointer]:
+                          - img "Review Image" [ref=e664] [cursor=pointer]
+                          - generic [ref=e667] [cursor=pointer]: "+2"
+                    - group "User review" [ref=e669] [cursor=pointer]:
+                      - generic "Reviewer info" [ref=e670] [cursor=pointer]:
+                        - img [ref=e673] [cursor=pointer]
+                        - generic [ref=e675] [cursor=pointer]:
+                          - paragraph [ref=e676] [cursor=pointer]: Chandra Sekhar
+                          - paragraph [ref=e677] [cursor=pointer]: 3 months ago
+                        - 'img "Rating: 5 stars" [ref=e679] [cursor=pointer]':
+                          - generic [ref=e680] [cursor=pointer]:
+                            - generic [ref=e681] [cursor=pointer]: "5.0"
+                            - img [ref=e682] [cursor=pointer]
+                      - paragraph [ref=e684] [cursor=pointer]: good ambiance and tasty food and proper servjce, I highly recommend this for a good evening with family or friends
+          - generic [ref=e685]:
+            - heading "About the restaurant" [level=2] [ref=e687]
+            - generic [ref=e688]:
+              - heading "Cost" [level=2] [ref=e689]
+              - paragraph [ref=e691]: ₹1000 for two
+            - region [ref=e692]:
+              - heading "Cuisines" [level=2] [ref=e694]
+              - paragraph [ref=e695]: North Indian, Biryani, Mughlai, Andhra
+            - region "List of available facilities" [ref=e696]:
+              - heading "Available facilities" [level=2] [ref=e698]
+              - table [ref=e702]:
+                - row "Lunch Takeaway available" [ref=e703]:
+                  - cell "Lunch" [ref=e704]:
+                    - generic [ref=e705]:
+                      - generic [ref=e706]: ❖
+                      - generic [ref=e707]: Lunch
+                  - cell "Takeaway available" [ref=e708]:
+                    - generic [ref=e709]:
+                      - generic [ref=e710]: ❖
+                      - generic [ref=e711]: Takeaway available
+                - row "Dinner" [ref=e712]:
+                  - cell "Dinner" [ref=e713]:
+                    - generic [ref=e714]:
+                      - generic [ref=e715]: ❖
+                      - generic [ref=e716]: Dinner
+                - row "Home delivery" [ref=e717]:
+                  - cell "Home delivery" [ref=e718]:
+                    - generic [ref=e719]:
+                      - generic [ref=e720]: ❖
+                      - generic [ref=e721]: Home delivery
+          - generic [ref=e722]:
+            - heading "Location" [level=2] [ref=e724]
+            - generic [ref=e725]:
+              - link [ref=e726] [cursor=pointer]:
+                - /url: https://www.google.com/maps?q=12.8327310,80.2288600
+                - figure [ref=e727] [cursor=pointer]:
+                  - img "Restaurant Location Map" [ref=e729] [cursor=pointer]
+              - generic [ref=e732]:
+                - heading "GUNTUR GONGURA" [level=2] [ref=e733]
+                - generic [ref=e734]: Old 34, New 12, Ground Floor, Rajiv Gandhi Salai, Egatoor, Chennai
+              - generic [ref=e735]:
+                - link "Get directions" [ref=e736] [cursor=pointer]:
+                  - /url: https://www.google.com/maps?q=12.8327310,80.2288600
+                  - generic [ref=e737] [cursor=pointer]:
+                    - img [ref=e738] [cursor=pointer]
+                    - generic [ref=e740] [cursor=pointer]: Get directions
+                - link "Call restaurant" [ref=e741] [cursor=pointer]:
+                  - /url: tel:+919047566665, +916369261295
+                  - generic [ref=e742] [cursor=pointer]:
+                    - img [ref=e743] [cursor=pointer]
+                    - generic [ref=e745] [cursor=pointer]: +919047566665, +916369261295
+        - generic [ref=e747]:
+          - article [ref=e748]:
+            - heading "Book a table" [level=2] [ref=e750]
+            - generic [ref=e751]:
+              - generic [ref=e752]:
+                - generic [ref=e753]:
+                  - generic [ref=e754]: Date
+                  - button "Dropdown" [ref=e756] [cursor=pointer]:
+                    - generic [ref=e758] [cursor=pointer]: Today, 27 Sep
+                    - img [ref=e759] [cursor=pointer]
+                - generic [ref=e761]:
+                  - generic [ref=e762]: Guests
+                  - button "Dropdown" [active] [ref=e764] [cursor=pointer]:
+                    - generic [ref=e766] [cursor=pointer]: 1 guest
+                    - img [ref=e767] [cursor=pointer]
+              - button "Book a table" [ref=e769] [cursor=pointer]
+          - generic [ref=e770]:
+            - img "Download QR" [ref=e773]
+            - generic [ref=e775]:
+              - heading "Download District" [level=2] [ref=e776]
+              - list [ref=e777]:
+                - listitem [ref=e778]: Exclusive offers and deals
+                - listitem [ref=e779]: Pay via District
+    - generic [ref=e781]:
+      - generic [ref=e782]:
+        - link "app-store" [ref=e785] [cursor=pointer]:
+          - /url: /
+          - img "app-store" [ref=e786] [cursor=pointer]
+        - generic [ref=e787]:
+          - link "Terms & Conditions" [ref=e788] [cursor=pointer]:
+            - /url: /policies/terms-of-service
+            - generic [ref=e789] [cursor=pointer]: Terms & Conditions
+          - link "Privacy Policy" [ref=e790] [cursor=pointer]:
+            - /url: /policies/privacy
+            - generic [ref=e791] [cursor=pointer]: Privacy Policy
+          - link "Contact Us" [ref=e792] [cursor=pointer]:
+            - /url: /contact
+            - generic [ref=e793] [cursor=pointer]: Contact Us
+          - link "List your events" [ref=e794] [cursor=pointer]:
+            - /url: /events/list-your-event
+            - generic [ref=e795] [cursor=pointer]: List your events
+        - generic [ref=e797]:
+          - img "Download the app" [ref=e798]
+          - paragraph [ref=e799]: Scan to download the app
+      - generic [ref=e801]:
+        - generic [ref=e802]: By accessing this page, you confirm that you have read, understood, and agreed to our Terms of Service, Cookie Policy, Privacy Policy, and Content Guidelines. All rights reserved.
+        - generic [ref=e803]:
+          - link "Facebook Logo" [ref=e804] [cursor=pointer]:
+            - /url: https://www.facebook.com/districtupdates
+            - img "Facebook Logo" [ref=e805] [cursor=pointer]
+          - link "Instagram Logo" [ref=e806] [cursor=pointer]:
+            - /url: https://www.instagram.com/districtupdates/
+            - img "Instagram Logo" [ref=e807] [cursor=pointer]
+          - link "Twitter Logo" [ref=e808] [cursor=pointer]:
+            - /url: https://x.com/district_india
+            - img "Twitter Logo" [ref=e809] [cursor=pointer]
+          - link "YouTube Logo" [ref=e810] [cursor=pointer]:
+            - /url: https://www.youtube.com/@district.culture
+            - img "YouTube Logo" [ref=e811] [cursor=pointer]
+  - alert [ref=e812]
+  - dialog:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - heading "Select Location" [level=5]
+              - generic:
+                - generic:
+                  - textbox "Search city, area or locality"
+              - button "Use Current Location":
+                - generic:
+                  - generic:
+                    - img "location"
+                  - generic:
+                    - generic: Use Current Location
+            - generic:
+              - generic:
+                - heading "All Cities" [level=5]
+```
